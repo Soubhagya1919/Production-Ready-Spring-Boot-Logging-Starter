@@ -28,8 +28,8 @@ class LoggingPropertiesTest {
     void shouldBindFromConfiguration() {
         Map<String, Object> config = Map.of(
                 "microservices.logging.enabled", "true",
-                "microservices.logging.service-name", "test-service",
-                "microservices.logging.max-payload-length", "2000"
+                "microservices.logging.serviceName", "test-service",        // ✅ Changed from service-name
+                "microservices.logging.maxPayloadLength", "2000"            // ✅ Changed from max-payload-length
         );
 
         ConfigurationPropertySource source = new MapConfigurationPropertySource(config);
