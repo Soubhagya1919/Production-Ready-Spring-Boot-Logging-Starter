@@ -844,7 +844,7 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 
 ## 🆘 **Support**
 
-- 📧 **Email:** support@yourcompany.com
+- 📧 **Email:** soubhagyamohapatra.bbsr@gmail.com
 - 💬 **Slack:** [\#logging-starter](https://yourcompany.slack.com/channels/logging-starter)
 - 🐛 **Issues:** [GitHub Issues](https://github.com/yourcompany/microservices-logging-starter/issues)
 - 📖 **Documentation:** [Wiki](https://github.com/yourcompany/microservices-logging-starter/wiki)
@@ -870,6 +870,4 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 - **v1.2.0** - Security enhancements and data masking
 - **v2.0.0** - Planned: OpenTelemetry integration
 
-**Made with ❤️ by the Platform Engineering Team**
-
-*Empowering microservices with production-grade logging capabilities.*
+**Made with ❤️ by me**
